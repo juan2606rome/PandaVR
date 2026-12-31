@@ -1,13 +1,13 @@
-<p align="center"><img src="assets/koko.png" alt="KOKO VR" width="128"></p>
+<p align="center"><img src="assets/tama.png" alt="TAMA VR" width="128"></p>
 
-<h1 align="center">KOKO VR</h1>
+<h1 align="center">TAMA VR</h1>
 
-Descargas oficiales de KOKO VR (antes PandaVR): usa tu celular Android como visor de realidad virtual para SteamVR en tu PC con Windows.
-Official KOKO VR downloads (formerly PandaVR): use your Android phone as a VR headset for SteamVR on your Windows PC.
+Descargas oficiales de TAMA VR (antes KOKO VR y PandaVR): usa tu celular Android como visor de realidad virtual para SteamVR en tu PC con Windows.
+Official TAMA VR downloads (formerly KOKO VR and PandaVR): use your Android phone as a VR headset for SteamVR on your Windows PC.
 
 **[Descargar la última versión / Download the latest release](https://github.com/juan2606rome/PandaVR/releases/latest)**
 
-- `KOKO-VR-Setup.exe`: instalador para Windows 10/11 (64 bits) / Windows installer.
-- `KOKO-VR.apk`: app para Android 8.0+ / Android app.
+- `TAMA-VR-Setup.exe`: instalador para Windows 10/11 (64 bits) / Windows installer.
+- `TAMA-VR.apk`: app para Android 8.0+ / Android app.
 
-Sitio web / Website: https://kokovr.netlify.app · Soporte / Support: https://kokovr.netlify.app/soporte
+Sitio web / Website: https://tamavr.netlify.app · Soporte / Support: https://tamavr.netlify.app/soporte
